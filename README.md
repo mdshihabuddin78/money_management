@@ -14,6 +14,10 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000` in Chrome. Alternatively, open the folder in VS Code and use the Live Server extension. Stop the Python server with `Ctrl+C` when you are finished. Bootstrap, Bootstrap Icons, Chart.js, SweetAlert2, and the optional web fonts are loaded from CDNs, so those presentation and interaction libraries require an internet connection. Financial records remain in this browser and are not sent to those providers.
 
+## Install on a phone
+
+Publish the app on an HTTPS address, then open that address in Chrome on Android. Use Chrome’s **Install app** or **Add to Home screen** menu item to add it; the installed shortcut uses the Shihab Finance app icon. The app does not currently work offline.
+
 ## Use it
 
 - Add, edit, or delete income and expenses with a date, category, amount, description, and payment method.
